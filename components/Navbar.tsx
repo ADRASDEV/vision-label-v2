@@ -30,9 +30,7 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         {/* Logo */}
-        <span className="font-display font-black text-base tracking-tight">
-          VISION<span className="text-accent">.</span>LABEL
-        </span>
+        <img src="/img/logo.png" alt="Vision Label" className="h-10 w-auto" />
 
         {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-8">

@@ -76,7 +76,7 @@ export default function WhyUs() {
               </h3>
 
               {/* Description */}
-              <p className="text-muted leading-[1.75] text-sm">
+              <p className="text-white/70 leading-[1.75] text-sm">
                 {reason.description}
               </p>
             </div>

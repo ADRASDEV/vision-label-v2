@@ -100,7 +100,7 @@ export default function Process() {
               </h3>
 
               {/* Description */}
-              <p className="text-muted text-sm leading-[1.7]">
+              <p className="text-white/70 text-sm leading-[1.7]">
                 {step.description}
               </p>
             </div>

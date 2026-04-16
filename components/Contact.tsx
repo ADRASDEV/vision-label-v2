@@ -73,13 +73,13 @@ export default function Contact() {
             >
               {tx.contact.title}
             </h2>
-            <p className="text-muted leading-[1.75] mb-8 text-sm max-w-sm">
+            <p className="text-white/70 leading-[1.75] mb-8 text-sm max-w-sm">
               {tx.contact.subtitle}
             </p>
 
             <div className="space-y-3">
               {tx.contact.bullets.map((bullet) => (
-                <p key={bullet} className="flex items-center gap-3 font-mono text-[11px] tracking-[0.12em] text-muted">
+                <p key={bullet} className="flex items-center gap-3 font-mono text-[11px] tracking-[0.12em] text-white/70">
                   <span className="text-accent font-bold">→</span>
                   <span className="uppercase">{bullet}</span>
                 </p>
@@ -110,56 +110,56 @@ export default function Contact() {
                   <p className="font-display text-xl font-bold mb-2 tracking-tight">
                     {tx.contact.successTitle}
                   </p>
-                  <p className="text-muted text-sm">{tx.contact.successText}</p>
+                  <p className="text-white/70 text-sm">{tx.contact.successText}</p>
                 </div>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-muted mb-2">
+                    <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-white/70 mb-2">
                       {tx.contact.fields.name}
                     </label>
                     <input
                       name="nombre"
                       required
-                      className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-muted/40 focus:outline-none focus:border-accent/50 transition-colors"
+                      className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-white/70/40 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder={tx.contact.placeholders.name}
                     />
                   </div>
                   <div>
-                    <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-muted mb-2">
+                    <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-white/70 mb-2">
                       {tx.contact.fields.business}
                     </label>
                     <input
                       name="negocio"
                       required
-                      className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-muted/40 focus:outline-none focus:border-accent/50 transition-colors"
+                      className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-white/70/40 focus:outline-none focus:border-accent/50 transition-colors"
                       placeholder={tx.contact.placeholders.business}
                     />
                   </div>
                 </div>
                 <div>
-                  <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-muted mb-2">
+                  <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-white/70 mb-2">
                     {tx.contact.fields.email}
                   </label>
                   <input
                     name="email"
                     type="email"
                     required
-                    className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-muted/40 focus:outline-none focus:border-accent/50 transition-colors"
+                    className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-white/70/40 focus:outline-none focus:border-accent/50 transition-colors"
                     placeholder={tx.contact.placeholders.email}
                   />
                 </div>
                 <div>
-                  <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-muted mb-2">
+                  <label className="block font-mono text-[10px] tracking-[0.2em] uppercase text-white/70 mb-2">
                     {tx.contact.fields.message}
                   </label>
                   <textarea
                     name="mensaje"
                     required
                     rows={4}
-                    className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-muted/40 focus:outline-none focus:border-accent/50 transition-colors resize-none"
+                    className="w-full bg-surface border border-white/[0.07] px-4 py-3 text-sm text-white placeholder:text-white/70/40 focus:outline-none focus:border-accent/50 transition-colors resize-none"
                     placeholder={tx.contact.placeholders.message}
                   />
                 </div>
