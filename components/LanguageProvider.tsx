@@ -10,13 +10,13 @@ type LanguageContextType = {
 }
 
 const LanguageContext = createContext<LanguageContextType>({
-  lang: 'es',
+  lang: 'en',
   setLang: () => {},
-  tx: t.es,
+  tx: t.en,
 })
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLang] = useState<Lang>('es')
+  const [lang, setLang] = useState<Lang>('en')
   return (
     <LanguageContext.Provider value={{ lang, setLang, tx: t[lang] }}>
       {children}

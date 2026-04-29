@@ -22,13 +22,13 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Vision Label — De invisible a inevitable',
+  title: 'Vision Label — From invisible to inevitable',
   description:
-    'Agencia de diseño web, SEO local y posicionamiento digital. Hacemos que tu negocio aparezca primero cuando tus clientes te buscan.',
-  keywords: ['agencia web', 'SEO local', 'landing pages', 'posicionamiento Google', 'GEO', 'diseño web'],
+    'Web design agency, local SEO and digital positioning. We make your business appear first when your customers search for you.',
+  keywords: ['web agency', 'local SEO', 'landing pages', 'Google ranking', 'GEO', 'web design'],
   openGraph: {
-    title: 'Vision Label — De invisible a inevitable',
-    description: 'Diseñamos la presencia digital que hace que tus clientes te encuentren primero.',
+    title: 'Vision Label — From invisible to inevitable',
+    description: 'We design the digital presence that makes your customers find you first.',
     type: 'website',
   },
 }
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="es"
+      lang="en"
       className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <body>
